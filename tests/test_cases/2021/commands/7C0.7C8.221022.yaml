@@ -1,11 +1,11 @@
 command_id: 7C0.7C8.221022
 test_cases:
 - expected_values:
-    RAV4_FUEL_LEVEL: 6.69
-  response: 7C805621022029D
+    RAV4_FUEL_LEVEL: 4.54
+  response: 7C80562102201C6
 - expected_values:
-    RAV4_FUEL_LEVEL: 15.36
-  response: 7C8056210220600
+    RAV4_FUEL_LEVEL: 10.24
+  response: 7C8056210220400
 - expected_values:
     RAV4_FUEL_LEVEL: 17.91
   response: 7C80562102206FF
