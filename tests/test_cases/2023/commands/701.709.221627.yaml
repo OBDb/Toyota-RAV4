@@ -1,8 +1,8 @@
 command_id: 701.709.221627
 test_cases:
 - expected_values:
-    RAV4_TF1_PAN: 63.5
-  response: '709056216273980'
+    RAV4_TF1_PAN: 60.125
+  response: 7090562162737A0
 - expected_values:
     RAV4_TF1_PAN: 68
   response: 709056216273C00
