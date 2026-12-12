@@ -7,8 +7,8 @@ test_cases:
     RAV4_TF1_PAN: 68
   response: 709056216273C00
 - expected_values:
-    RAV4_TF1_PAN: 80.375
-  response: '7090562162742E0'
+    RAV4_TF1_PAN: 71.375
+  response: 709056216273DE0
 - expected_values:
     RAV4_TF1_PAN: 216.5
   response: '709056216278E80'
