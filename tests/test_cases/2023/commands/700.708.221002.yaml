@@ -1,8 +1,8 @@
 command_id: 700.708.221002
 test_cases:
 - expected_values:
-    RAV4_12V_V: 11.89938
-  response: '708056210022614'
+    RAV4_12V_V: 11.71872
+  response: '708056210022580'
 - expected_values:
     RAV4_12V_V: 13.43258
   response: 708056210022AFC
