@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     RAV4_DIST_SINCE_BAT_DISC: 56065
   response: 7080562106CDB01
+- expected_values:
+    RAV4_DIST_SINCE_BAT_DISC: 65535
+  response: 7080562106CFFFF
