@@ -1,6 +1,11 @@
 command_id: 700.708.2215F6
 test_cases:
 - expected_values:
+    RAV4_INITIAL_ENG_BAT_V_LO: 8.8
+  response: |-
+    70810096215F6000058
+    7082102ED4700000000
+- expected_values:
     RAV4_INITIAL_ENG_BAT_V_LO: 9.3
   response: |-
     70810096215F600005D
@@ -20,11 +25,6 @@ test_cases:
   response: |-
     70810096215F6000061
     7082100D95F00000000
-- expected_values:
-    RAV4_INITIAL_ENG_BAT_V_LO: 9.7
-  response: |-
-    70810096215F6000061
-    70821044B5E00000000
 - expected_values:
     RAV4_INITIAL_ENG_BAT_V_LO: 9.8
   response: |-

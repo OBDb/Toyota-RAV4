@@ -12,3 +12,7 @@ test_cases:
     RAV4_ENG_ODO_RAW: 37654
     RAV4_ENG_ODO_UNIT: MI
   response: '7080762010302009316'
+- expected_values:
+    RAV4_ENG_ODO_RAW: 53614
+    RAV4_ENG_ODO_UNIT: MI
+  response: 708076201030200D16E
