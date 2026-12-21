@@ -12,3 +12,7 @@ test_cases:
     RAV4_ODO_V5_RAW: 53773
     RAV4_ODO_V5_UNIT: MI
   response: 709076201030200D20D
+- expected_values:
+    RAV4_ODO_V5_RAW: 54208
+    RAV4_ODO_V5_UNIT: MI
+  response: 709076201030200D3C0
