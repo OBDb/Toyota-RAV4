@@ -7,8 +7,8 @@ test_cases:
     RAV4_ATF_T_PAN_V3: 11.875
   response: '7080562162733E0'
 - expected_values:
-    RAV4_ATF_T_PAN_V3: 20
-  response: 708056216273C00
+    RAV4_ATF_T_PAN_V3: 15
+  response: '708056216273700'
 - expected_values:
     RAV4_ATF_T_PAN_V3: 91.875
   response: '7080562162783E0'
