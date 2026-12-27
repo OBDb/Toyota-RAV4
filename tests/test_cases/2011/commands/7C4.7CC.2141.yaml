@@ -1,0 +1,8 @@
+command_id: 7C4.7CC.2141
+test_cases:
+- expected_values:
+    RAV4_AIR_MIX_SERVO_TARG_D: 31
+  response: 7CC0361411F
+- expected_values:
+    RAV4_AIR_MIX_SERVO_TARG_D: 34
+  response: 7CC03614122

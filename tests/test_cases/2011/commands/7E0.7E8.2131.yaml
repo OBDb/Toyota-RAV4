@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2131
+test_cases:
+- expected_values:
+    RAV4_VALVEMATIC_CURRENT: 418.75
+  response: 7E8066131A780A218
