@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     RAV4_VALVEMATIC_CURRENT: 418.75
   response: 7E8066131A780A218
+- expected_values:
+    RAV4_VALVEMATIC_CURRENT: 419.375
+  response: 7E8066131A7C0A22A
+- expected_values:
+    RAV4_VALVEMATIC_CURRENT: 420.625
+  response: 7E8066131A840A24F
+- expected_values:
+    RAV4_VALVEMATIC_CURRENT: 421.25
+  response: 7E8066131A880A261
+- expected_values:
+    RAV4_VALVEMATIC_CURRENT: 421.875
+  response: 7E8066131A8C0A274
+- expected_values:
+    RAV4_VALVEMATIC_CURRENT: 422.5
+  response: 7E8066131A900A286
