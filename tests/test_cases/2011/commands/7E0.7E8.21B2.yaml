@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.21B2
+test_cases:
+- expected_values:
+    RAV4_KNOCK_ADJUST: -55.93738
+    RAV4_KNOCK_FEEDBACK: 1016.01648
+  response: |-
+    7E8100D61B201028700
+    7E82146000000470000

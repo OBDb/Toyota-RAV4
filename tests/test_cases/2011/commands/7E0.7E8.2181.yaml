@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2181
+test_cases:
+- expected_values:
+    RAV4_SPD_NT: 600
+  response: 7E80461810C00
+- expected_values:
+    RAV4_SPD_NT: 750
+  response: 7E80461810F00
