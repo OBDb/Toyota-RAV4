@@ -863,7 +863,7 @@
     {"id": "RAV4_TIME_SINCE_DTC_CLEARED_V2",    "path": "Engine",   "fmt": {"bix": 176, "len": 16, "max": 65535,                                                     "unit": "minutes"           }, "name": "Time since DTCs cleared"},
     {"id": "RAV4_BATTERY_VOLTAGE_7E0_V2",       "path": "Battery",  "fmt": {"bix": 192, "len": 16, "max": 65.535,                           "div": 1000,             "unit": "volts"             }, "name": "Battery voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "01"}, "freq": 1, "filter": { "from": 2016, "to": 2018 }, "dbgfilter": { "from": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "01"}, "freq": 1, "filter": { "from": 2016, "to": 2018 }, "dbgfilter": { "to": 2016, "from": 2018 },
   "signals": [
     {"id": "RAV4_CALCULATED_LOAD_7E0_V3",       "path": "Engine",   "fmt": {            "len": 8,  "max": 100,                  "mul": 100, "div": 255,              "unit": "percent"           }, "name": "Calculated load"},
     {"id": "RAV4_MAF_7E0_V3",                   "path": "Engine",   "fmt": {"bix": 24,  "len": 16, "max": 655.35,                           "div": 100,              "unit": "gramsPerSecond"    }, "name": "Mass air flow",                     "suggestedMetric": "massAirFlow"},
