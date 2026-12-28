@@ -7,6 +7,12 @@ test_cases:
     RAV4_RR_WHL_SPD: 1.27843
   response: 7B90762100301000100
 - expected_values:
+    RAV4_FL_WHL_SPD: 1.27843
+    RAV4_FR_WHL_SPD: 1.27843
+    RAV4_RL_WHL_SPD: 1.27843
+    RAV4_RR_WHL_SPD: 1.27843
+  response: 7B90762100301010101
+- expected_values:
     RAV4_FL_WHL_SPD: 5.11373
     RAV4_FR_WHL_SPD: 5.11373
     RAV4_RL_WHL_SPD: 5.11373
