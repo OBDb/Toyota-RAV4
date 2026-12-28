@@ -7,8 +7,8 @@ test_cases:
     RAV4_FUEL_LEVEL: 10.24
   response: 7C8056210220400
 - expected_values:
-    RAV4_FUEL_LEVEL: 17.91
-  response: 7C80562102206FF
+    RAV4_FUEL_LEVEL: 12.79
+  response: 7C80562102204FF
 - expected_values:
     RAV4_FUEL_LEVEL: 25.6
   response: 7C8056210220A00
