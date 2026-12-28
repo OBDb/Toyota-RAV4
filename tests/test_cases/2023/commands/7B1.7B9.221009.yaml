@@ -1,6 +1,54 @@
 command_id: 7B1.7B9.221009
 test_cases:
 - expected_values:
+    RAV4_REAL_ENG_TQ: 143.3125
+    RAV4_STEER_ANG: 0
+  response: |-
+    7B9100B621009000380
+    7B9216811EA80000000
+- expected_values:
+    RAV4_REAL_ENG_TQ: 150
+    RAV4_STEER_ANG: 1.5
+  response: |-
+    7B9100B621009000380
+    7B9216D138A800F0000
+- expected_values:
+    RAV4_REAL_ENG_TQ: 150
+    RAV4_STEER_ANG: 0
+  response: |-
+    7B9100B621009000380
+    7B9216D13CF80000000
+- expected_values:
+    RAV4_REAL_ENG_TQ: 150
+    RAV4_STEER_ANG: 0
+  response: |-
+    7B9100B621009000380
+    7B9216E132E80000000
+- expected_values:
+    RAV4_REAL_ENG_TQ: -17.71875
+    RAV4_STEER_ANG: 6
+  response: |-
+    7B9100B62100900FF80
+    7B92100FDC9803C0000
+- expected_values:
+    RAV4_REAL_ENG_TQ: 22.6875
+    RAV4_STEER_ANG: 85.5
+  response: |-
+    7B9100B621009010283
+    7B9210002D683570000
+- expected_values:
+    RAV4_REAL_ENG_TQ: 114.5625
+    RAV4_STEER_ANG: 16.5
+  response: |-
+    7B9100B621009050284
+    7B9214D0E5280A50000
+- expected_values:
+    RAV4_REAL_ENG_TQ: 150
+    RAV4_STEER_ANG: -16.5
+  response: |-
+    7B9100B621009F9037B
+    7B9216D131B7F5B0000
+- expected_values:
     RAV4_REAL_ENG_TQ: -14
     RAV4_STEER_ANG: 3
   response: |-
