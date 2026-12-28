@@ -1,0 +1,14 @@
+command_id: 7B1.7B9.221003
+test_cases:
+- expected_values:
+    RAV4_FL_WHL_SPD: 0
+    RAV4_FR_WHL_SPD: 1.27843
+    RAV4_RL_WHL_SPD: 0
+    RAV4_RR_WHL_SPD: 1.27843
+  response: 7B90762100301000100
+- expected_values:
+    RAV4_FL_WHL_SPD: 15.34118
+    RAV4_FR_WHL_SPD: 15.34118
+    RAV4_RL_WHL_SPD: 15.34118
+    RAV4_RR_WHL_SPD: 15.34118
+  response: 7B9076210030C0C0C0C

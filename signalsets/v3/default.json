@@ -669,30 +669,30 @@
   "signals": [
     {"id": "RAV4_MASTER_CYL_TEMP", "path": "Engine", "fmt": { "len": 8, "max": 100, "min": -20, "add": -80, "unit": "celsius" }, "name": "Master cylinder sensor temperature"}
   ]},
-{ "hdr": "7B1", "rax": "7B9", "cmd": {"22": "0103"}, "freq": 30, "dbgfilter": { "to": 2019, "years": [2021, 2022, 2023], "from": 2025 },
+{ "hdr": "7B1", "rax": "7B9", "cmd": {"22": "0103"}, "freq": 30, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "RAV4_TOT_DIST", "path": "Trips", "fmt": { "len": 32, "max": 150, "unit": "scalar" }, "name": "Total distance"}
   ]},
-{ "hdr": "7B1", "rax": "7B9", "cmd": {"22": "1003"}, "freq": 0.25, "dbgfilter": { "to": 2019, "years": [2021, 2022, 2023], "from": 2025 },
+{ "hdr": "7B1", "rax": "7B9", "cmd": {"22": "1003"}, "freq": 0.25, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "RAV4_FR_WHL_SPD", "path": "Tires", "fmt": {           "len": 8, "max": 150, "mul": 326, "div": 255, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"},
     {"id": "RAV4_FL_WHL_SPD", "path": "Tires", "fmt": {"bix": 8,  "len": 8, "max": 150, "mul": 326, "div": 255, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
     {"id": "RAV4_RR_WHL_SPD", "path": "Tires", "fmt": {"bix": 16, "len": 8, "max": 150, "mul": 326, "div": 255, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"},
     {"id": "RAV4_RL_WHL_SPD", "path": "Tires", "fmt": {"bix": 24, "len": 8, "max": 150, "mul": 326, "div": 255, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"}
   ]},
-{ "hdr": "7B1", "rax": "7B9", "cmd": {"22": "1009"}, "freq": 0.25, "dbgfilter": { "to": 2019, "years": [2021, 2022, 2023], "from": 2025 },
+{ "hdr": "7B1", "rax": "7B9", "cmd": {"22": "1009"}, "freq": 0.25, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2025 },
   "signals": [
     {"id": "RAV4_REAL_ENG_TQ", "path": "Engine", "fmt": {"bix": 32, "len": 16, "max": 150, "min": -20, "div": 32,                 "sign": true, "unit": "newtonMeters" }, "name": "Real engine torque"},
     {"id": "RAV4_STEER_ANG",   "path": "Engine", "fmt": {"bix": 48, "len": 16, "max": 150, "min": -20, "div": 10, "add": -3276.8,               "unit": "degrees"      }, "name": "Steering angle"}
   ]},
-{ "hdr": "7B1", "rax": "7B9", "cmd": {"22": "100E"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2021 },
+{ "hdr": "7B1", "rax": "7B9", "cmd": {"22": "100E"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2024 },
   "signals": [
     {"id": "RAV4_FRONT_AXLE_COUPLING", "path": "Transmission", "fmt": {           "len": 16, "max": 65.535, "div": 1000, "unit": "amps" }, "name": "Front axle coupling clutch current"},
     {"id": "RAV4_REAR_AXLE_COUPLING",  "path": "Transmission", "fmt": {"bix": 16, "len": 16, "max": 65.535, "div": 1000, "unit": "amps" }, "name": "Rear axle coupling clutch current"},
     {"id": "RAV4_LEFT_COUPLING_CLU",   "path": "Transmission", "fmt": {"bix": 32, "len": 16, "max": 65.535, "div": 1000, "unit": "amps" }, "name": "Left coupling clutch current"},
     {"id": "RAV4_RIGHT_COUPLING_CLU",  "path": "Transmission", "fmt": {"bix": 48, "len": 16, "max": 65.535, "div": 1000, "unit": "amps" }, "name": "Right coupling clutch current"}
   ]},
-{ "hdr": "7B1", "rax": "7B9", "cmd": {"22": "100F"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2021 },
+{ "hdr": "7B1", "rax": "7B9", "cmd": {"22": "100F"}, "freq": 1, "dbgfilter": { "to": 2019, "years": [2021, 2022], "from": 2024 },
   "signals": [
     {"id": "RAV4_FRONT_AXLE_COUPLING_CLU",    "path": "Transmission", "fmt": {"bix": 8, "len": 1, "max": 1, "unit": "offon" }, "name": "Front axle coupling clutch position sensor status"},
     {"id": "RAV4_REAR_AXLE_COUPLING_CLU_POS", "path": "Transmission", "fmt": {"bix": 9, "len": 1, "max": 1, "unit": "offon" }, "name": "Rear axle coupling clutch position sensor status"}

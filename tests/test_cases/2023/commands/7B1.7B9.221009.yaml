@@ -1,0 +1,14 @@
+command_id: 7B1.7B9.221009
+test_cases:
+- expected_values:
+    RAV4_REAL_ENG_TQ: -14
+    RAV4_STEER_ANG: 3
+  response: |-
+    7B9100B621009FF0080
+    7B92100FE40801E0000
+- expected_values:
+    RAV4_REAL_ENG_TQ: 7.84375
+    RAV4_STEER_ANG: 150
+  response: |-
+    7B9100B621009FFFA81
+    7B9210000FB87BC0000
