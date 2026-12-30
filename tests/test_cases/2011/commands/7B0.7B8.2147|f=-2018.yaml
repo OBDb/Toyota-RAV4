@@ -15,9 +15,15 @@ test_cases:
 - expected_values:
     RAV4_LAT_G: 0
     RAV4_LNG_G: -0.06
-    RAV4_STEER_ANGLE: -57
+    RAV4_STEER_ANGLE: -249.2
+    RAV4_YAW_RATE3: 5
+  response: 7B807614700FD857644
+- expected_values:
+    RAV4_LAT_G: 0
+    RAV4_LNG_G: -0.02
+    RAV4_STEER_ANGLE: -10
     RAV4_YAW_RATE3: 0
-  response: 7B807614700FD807DC6
+  response: 7B807614700FF807F9C
 - expected_values:
     RAV4_LAT_G: 0.02
     RAV4_LNG_G: -0.26
@@ -25,35 +31,23 @@ test_cases:
     RAV4_YAW_RATE3: 0
   response: 7B807614701F3808002
 - expected_values:
-    RAV4_LAT_G: 0.02
-    RAV4_LNG_G: -0.02
-    RAV4_STEER_ANGLE: -1.3
-    RAV4_YAW_RATE3: 0
-  response: 7B807614701FF807FF3
-- expected_values:
-    RAV4_LAT_G: 0.04
-    RAV4_LNG_G: 0.06
-    RAV4_STEER_ANGLE: 2.6
-    RAV4_YAW_RATE3: 0
-  response: 7B8076147020380801A
-- expected_values:
     RAV4_LAT_G: 0.04
     RAV4_LNG_G: -0.12
     RAV4_STEER_ANGLE: -0.1
     RAV4_YAW_RATE3: 0
   response: 7B807614702FA807FFF
 - expected_values:
-    RAV4_LAT_G: 0.04
-    RAV4_LNG_G: -0.08
-    RAV4_STEER_ANGLE: 2.8
-    RAV4_YAW_RATE3: 1
-  response: 7B807614702FC81801C
+    RAV4_LAT_G: 0.14
+    RAV4_LNG_G: 0.04
+    RAV4_STEER_ANGLE: 101.4
+    RAV4_YAW_RATE3: 13
+  response: 7B807614707028D83F6
 - expected_values:
-    RAV4_LAT_G: 0.12
-    RAV4_LNG_G: -0.06
-    RAV4_STEER_ANGLE: -2.2
-    RAV4_YAW_RATE3: -3
-  response: 7B807614706FD7D7FEA
+    RAV4_LAT_G: -0.04
+    RAV4_LNG_G: 0.06
+    RAV4_STEER_ANGLE: -53.6
+    RAV4_YAW_RATE3: -6
+  response: 7B8076147FE037A7DE8
 - expected_values:
     RAV4_LAT_G: -0.02
     RAV4_LNG_G: -0.2
