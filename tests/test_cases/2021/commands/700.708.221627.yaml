@@ -1,11 +1,11 @@
 command_id: 700.708.221627
 test_cases:
 - expected_values:
-    RAV4_ATF_T_PAN_V3: 5.625
-  response: 708056216272DA0
+    RAV4_ATF_T_PAN_V3: 2.5
+  response: 708056216272A80
 - expected_values:
-    RAV4_ATF_T_PAN_V3: 10
-  response: '708056216273200'
+    RAV4_ATF_T_PAN_V3: 5
+  response: 708056216272D00
 - expected_values:
     RAV4_ATF_T_PAN_V3: 11.875
   response: '7080562162733E0'
